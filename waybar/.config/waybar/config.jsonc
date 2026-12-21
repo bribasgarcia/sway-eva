@@ -1,0 +1,43 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 42,
+    "spacing": 8,
+    "modules-left": ["sway/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["cpu", "memory", "network", "pulseaudio", "battery"],
+
+    "sway/workspaces": {
+        "format": "{name}"
+    },
+
+    "clock": {
+        "format": "♡  {:%d/%m · %H:%M}  ♡"
+    },
+
+    "cpu": {
+        "format": "♡ CPU {usage}% ♡"
+    },
+
+    "memory": {
+        "format": "♡ RAM {percentage}% ♡"
+    },
+
+    "network": {
+        "interface": "wlp4s0",
+        "format-wifi": "♡ WIFI {essid} ♡",
+        "format-disconnected": "♡ WIFI OFF ♡"
+    },
+
+    "pulseaudio": {
+        "format": "♡ VOL {volume}% ♡",
+        "format-muted": "♡ VOL OFF ♡",
+        "on-click": "pavucontrol"
+    },
+
+    "battery": {
+        "bat": "BAT1",
+        "format": "♡ BAT {capacity}% ♡",
+        "format-charging": "♡ BAT {capacity}% ♡"
+    }
+}

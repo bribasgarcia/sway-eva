@@ -1,0 +1,121 @@
+* {
+    font-family: "Inter", "FontAwesome", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #0A0710;
+    color: #EDE6FF;
+}
+
+tooltip {
+    background: #14101C;
+    color: #B98AE8;
+    border: 1px solid #7B3FB8;
+    border-radius: 10px;
+}
+
+tooltip label {
+    padding: 7px;
+}
+
+/* Áreas de trabalho */
+#workspaces {
+    margin-left: 12px;
+}
+
+#workspaces button {
+    color: #8C7FA8;
+    background: transparent;
+    padding: 0 13px;
+    margin: 7px 3px;
+    border-radius: 10px;
+}
+
+#workspaces button.focused {
+    background: #C8281E;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+#workspaces button:hover {
+    background: #241A33;
+    color: #B98AE8;
+}
+
+/* Relógio */
+#clock {
+    color: #A66CE0;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 0 15px;
+}
+
+/* Módulos da direita */
+#cpu, #memory, #network,
+#pulseaudio, #battery, #tray {
+    background: #14101C;
+    padding: 0 13px;
+    margin: 7px 3px;
+    border-radius: 10px;
+}
+
+#cpu {
+    color: #FF5A4E;
+}
+
+#memory {
+    color: #6F8BFF;
+}
+
+#network {
+    color: #8BE04E;
+}
+
+#pulseaudio {
+    color: #E8D36A;
+}
+
+#battery {
+    color: #F07A45;
+}
+
+#battery.charging {
+    color: #4FD1E0;
+}
+
+#battery.warning {
+    color: #FF9F1C;
+}
+
+#battery.critical {
+    color: #FF3B30;
+}
+
+#tray {
+    color: #EDE6FF;
+}
+
+/* Caps Lock */
+#keyboard-state {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+#keyboard-state label {
+    padding: 0;
+    margin: 0;
+}
+
+#keyboard-state label.locked {
+    background: #C8281E;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 0 13px;
+    margin: 7px 3px;
+    border-radius: 10px;
+}
